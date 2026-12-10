@@ -53,7 +53,10 @@ def _clip(path: Path, seconds: float) -> int:
 
 def child() -> int:
     from hermes_cli.plugins import discover_plugins
-    from tools.transcription_tools import transcribe_audio
+    try:  # Hermes moved speech code to speech/ on 2026-11-30 (42866787a1)
+        from speech.transcription.transcriber import transcribe_audio
+    except ImportError:
+        from tools.transcription_tools import transcribe_audio
 
     discover_plugins(force=True)
     clips = HOME / "SECRET-CHAT-clips"

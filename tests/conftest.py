@@ -199,3 +199,13 @@ def chmod_plugin():
 @pytest.fixture
 def cmodes(chmod_plugin):
     return chmod_plugin.modes
+
+
+@pytest.fixture
+def semver_plugin():
+    return _load_plugin("semver-ref")
+
+
+@pytest.fixture
+def sv(semver_plugin):
+    return semver_plugin.versions

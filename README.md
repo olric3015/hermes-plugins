@@ -23,5 +23,6 @@ plugin with its own README.
 | [b64-ref](b64-ref/README.md) | `@b64:` references that decode base64, base64url, hex and percent-encoded text for the model: text as text, JSON pretty-printed, gzip inflated, and binary named by its format with a hex dump of its first bytes. |
 | [uuid-ref](uuid-ref/README.md) | `@uuid:` references that decode a UUID or ULID for the model: version and variant in words, the creation time a v1, v6, v7 or ULID carries, and whether a v1 node is a real network card address. |
 | [chmod-ref](chmod-ref/README.md) | `@chmod:` references that explain a file permission mode for the model: octal and ls -l forms, each class's rights in words, setuid, setgid and sticky, what a chmod change like u+x,go-w does to a mode, and what a umask gives new files. |
+| [semver-ref](semver-ref/README.md) | `@semver:` references that explain semantic versions and npm ranges for the model: what ^, ~, x and hyphen ranges allow, whether given versions match (pre-releases included), and how versions sort, worked out the way npm's semver package does. |
 
 MIT licensed.

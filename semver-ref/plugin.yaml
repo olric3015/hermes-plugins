@@ -1,0 +1,5 @@
+name: semver-ref
+version: 1.0.0
+description: "@semver: references that explain semantic versions and npm ranges for the model: what ^, ~, x and hyphen ranges allow, whether given versions match (pre-releases included), and how versions sort, worked out the way npm's semver package does."
+author: olric3015
+requires_hermes: ">=0.21.5"

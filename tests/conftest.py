@@ -209,3 +209,13 @@ def semver_plugin():
 @pytest.fixture
 def sv(semver_plugin):
     return semver_plugin.versions
+
+
+@pytest.fixture
+def exit_plugin():
+    return _load_plugin("exit-ref")
+
+
+@pytest.fixture
+def ec(exit_plugin):
+    return exit_plugin.codes

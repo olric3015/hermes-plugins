@@ -24,5 +24,6 @@ plugin with its own README.
 | [uuid-ref](uuid-ref/README.md) | `@uuid:` references that decode a UUID or ULID for the model: version and variant in words, the creation time a v1, v6, v7 or ULID carries, and whether a v1 node is a real network card address. |
 | [chmod-ref](chmod-ref/README.md) | `@chmod:` references that explain a file permission mode for the model: octal and ls -l forms, each class's rights in words, setuid, setgid and sticky, what a chmod change like u+x,go-w does to a mode, and what a umask gives new files. |
 | [semver-ref](semver-ref/README.md) | `@semver:` references that explain semantic versions and npm ranges for the model: what ^, ~, x and hyphen ranges allow, whether given versions match (pre-releases included), and how versions sort, worked out the way npm's semver package does. |
+| [exit-ref](exit-ref/README.md) | `@exit:` references that explain a process exit code for the model: the signal behind 137 or 139 and its usual causes, what shells, Python, git, curl, pytest and Docker mean by small codes, and the Windows status behind a code like 0xC0000005. |
 
 MIT licensed.

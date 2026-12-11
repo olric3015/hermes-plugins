@@ -1,0 +1,5 @@
+name: exit-ref
+version: 1.0.0
+description: "@exit: references that explain a process exit code for the model: the signal behind 137 or 139 and its usual causes, what shells, Python, git, curl, pytest and Docker mean by small codes, and the Windows status behind a code like 0xC0000005."
+author: olric3015
+requires_hermes: ">=0.21.5"

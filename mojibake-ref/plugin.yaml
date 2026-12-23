@@ -1,0 +1,5 @@
+name: mojibake-ref
+version: 1.0.0
+description: "@mojibake: references that repair garbled text for the model: GÃ¼zel becomes Güzel and itâ€™s becomes it’s, with the code page that garbled it (Windows-1252, Windows-1254, a Windows console code page ...), each changed sequence and its bytes, and the usual causes."
+author: olric3015
+requires_hermes: ">=0.21.5"

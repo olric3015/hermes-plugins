@@ -26,5 +26,6 @@ plugin with its own README.
 | [semver-ref](semver-ref/README.md) | `@semver:` references that explain semantic versions and npm ranges for the model: what ^, ~, x and hyphen ranges allow, whether given versions match (pre-releases included), and how versions sort, worked out the way npm's semver package does. |
 | [exit-ref](exit-ref/README.md) | `@exit:` references that explain a process exit code for the model: the signal behind 137 or 139 and its usual causes, what shells, Python, git, curl, pytest and Docker mean by small codes, and the Windows status behind a code like 0xC0000005. |
 | [errno-ref](errno-ref/README.md) | `@errno:` references that explain a system error for the model: what ECONNREFUSED, [Errno 111] or WinError 32 means and its usual causes, its number on Linux, macOS and Windows, the Python exception it becomes, and Node.js codes like -4058 and ENOTFOUND. |
+| [mojibake-ref](mojibake-ref/README.md) | `@mojibake:` references that repair garbled text for the model: GÃ¼zel becomes Güzel and itâ€™s becomes it’s, with the code page that garbled it (Windows-1252, Windows-1254, a Windows console code page ...), each changed sequence and its bytes, and the usual causes. |
 
 MIT licensed.

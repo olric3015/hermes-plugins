@@ -229,3 +229,13 @@ def errno_plugin():
 @pytest.fixture
 def en(errno_plugin):
     return errno_plugin.errnos
+
+
+@pytest.fixture
+def mojibake_plugin():
+    return _load_plugin("mojibake-ref")
+
+
+@pytest.fixture
+def mj(mojibake_plugin):
+    return mojibake_plugin.repair

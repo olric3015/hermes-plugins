@@ -219,3 +219,13 @@ def exit_plugin():
 @pytest.fixture
 def ec(exit_plugin):
     return exit_plugin.codes
+
+
+@pytest.fixture
+def errno_plugin():
+    return _load_plugin("errno-ref")
+
+
+@pytest.fixture
+def en(errno_plugin):
+    return errno_plugin.errnos

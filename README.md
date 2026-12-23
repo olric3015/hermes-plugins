@@ -25,5 +25,6 @@ plugin with its own README.
 | [chmod-ref](chmod-ref/README.md) | `@chmod:` references that explain a file permission mode for the model: octal and ls -l forms, each class's rights in words, setuid, setgid and sticky, what a chmod change like u+x,go-w does to a mode, and what a umask gives new files. |
 | [semver-ref](semver-ref/README.md) | `@semver:` references that explain semantic versions and npm ranges for the model: what ^, ~, x and hyphen ranges allow, whether given versions match (pre-releases included), and how versions sort, worked out the way npm's semver package does. |
 | [exit-ref](exit-ref/README.md) | `@exit:` references that explain a process exit code for the model: the signal behind 137 or 139 and its usual causes, what shells, Python, git, curl, pytest and Docker mean by small codes, and the Windows status behind a code like 0xC0000005. |
+| [errno-ref](errno-ref/README.md) | `@errno:` references that explain a system error for the model: what ECONNREFUSED, [Errno 111] or WinError 32 means and its usual causes, its number on Linux, macOS and Windows, the Python exception it becomes, and Node.js codes like -4058 and ENOTFOUND. |
 
 MIT licensed.

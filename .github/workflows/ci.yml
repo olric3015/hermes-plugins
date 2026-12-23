@@ -74,6 +74,7 @@ jobs:
           .venv/bin/python -m hermes_cli.main plugins validate "$GITHUB_WORKSPACE/uuid-ref"
           .venv/bin/python -m hermes_cli.main plugins validate "$GITHUB_WORKSPACE/semver-ref"
           .venv/bin/python -m hermes_cli.main plugins validate "$GITHUB_WORKSPACE/exit-ref"
+          .venv/bin/python -m hermes_cli.main plugins validate "$GITHUB_WORKSPACE/errno-ref"
       - name: End to end (aux-ledger)
         env:
           PYTHONPATH: ${{ github.workspace }}/hermes
@@ -146,6 +147,10 @@ jobs:
         env:
           PYTHONPATH: ${{ github.workspace }}/hermes
         run: hermes/.venv/bin/python tests/e2e/exit_ref_e2e.py
+      - name: End to end (errno-ref)
+        env:
+          PYTHONPATH: ${{ github.workspace }}/hermes
+        run: hermes/.venv/bin/python tests/e2e/errno_ref_e2e.py
 
   # wait-ledger needs the human-input hooks, first released in Hermes 0.21.6.
   wait-ledger:

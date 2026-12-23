@@ -1,0 +1,5 @@
+name: errno-ref
+version: 1.0.0
+description: "@errno: references that explain a system error number for the model: what ECONNREFUSED, [Errno 111] or WinError 32 means and its usual causes, its number on Linux, macOS and Windows, the Python exception it becomes, and the Node.js codes such as -4058 and ENOTFOUND."
+author: olric3015
+requires_hermes: ">=0.21.5"

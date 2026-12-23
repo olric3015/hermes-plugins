@@ -159,7 +159,8 @@ NODE_WINDOWS: Dict[str, int] = {
 NODE_ONLY: Dict[int, Tuple[str, str]] = {
     -4095: ("EOF", "end of file (libuv's own code, not an errno)"),
     -4080: ("ECHARSET", "invalid Unicode character (libuv's own code)"),
-    -4056: ("ENONET", "machine is not on the network (libuv's own code)"),
+    -4056: ("ENONET", "machine is not on the network (libuv's code on Windows and macOS; Linux has it as "
+                      "errno 64, so Node.js reports -64 there)"),
 }
 
 # Name lookups (getaddrinfo). Python raises socket.gaierror with these numbers.

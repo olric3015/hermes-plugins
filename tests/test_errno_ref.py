@@ -473,6 +473,8 @@ def test_node_numbers_match_libuv(en):
         numbers.update({name: -table[name] for name in en.NODE_WINDOWS if name in table})
     numbers.update(en.GAI_NODE)
     numbers.update({code: number for number, (code, _) in en.NODE_ONLY.items()})
+    if LINUX:  # Linux has ENONET as a real errno (64), so libuv gives it as -64 there
+        numbers["ENONET"] = -64
     script = ("const util = require('util'); const out = {};"
               "for (const [k, v] of Object.entries(JSON.parse(process.argv[1]))) {"
               "try { out[k] = util.getSystemErrorName(v); } catch (e) { out[k] = 'ERR'; } }"

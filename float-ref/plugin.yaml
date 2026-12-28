@@ -1,0 +1,5 @@
+name: float-ref
+version: 1.0.0
+description: "@float: references that show the model what a floating-point number really stores: the exact value behind 0.1 and its rounding error, whether a large ID survives as a JavaScript number, what float32, float16 and bfloat16 make of it, and why 0.1 + 0.2 == 0.3 is False."
+author: olric3015
+requires_hermes: ">=0.21.5"

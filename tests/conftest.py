@@ -239,3 +239,13 @@ def mojibake_plugin():
 @pytest.fixture
 def mj(mojibake_plugin):
     return mojibake_plugin.repair
+
+
+@pytest.fixture
+def float_plugin():
+    return _load_plugin("float-ref")
+
+
+@pytest.fixture
+def fl(float_plugin):
+    return float_plugin.floats

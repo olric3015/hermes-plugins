@@ -1,0 +1,5 @@
+name: cvss-ref
+version: 1.0.0
+description: "@cvss: references that explain a CVSS vector for the model: its score and severity worked out by the formulas of CVSS 2.0, 3.0, 3.1 and 4.0, what each metric means in words, whether a score written next to it is right, and how the score moves when a metric changes."
+author: olric3015
+requires_hermes: ">=0.21.5"

@@ -21,8 +21,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      # ftfy is test-only: mojibake-ref's repairs are held against it.
-      - run: python -m pip install "pytest>=8,<10" "croniter>=6,<7" "ftfy>=6,<7"
+      # ftfy and cvss are test-only: mojibake-ref's repairs and cvss-ref's scores are held against them.
+      - run: python -m pip install "pytest>=8,<10" "croniter>=6,<7" "ftfy>=6,<7" "cvss>=3.6,<4"
       # semver-ref's answers are held against npm's own semver package (7.8.6), run with Node.
       - uses: actions/checkout@v4
         with:
@@ -78,6 +78,7 @@ jobs:
           .venv/bin/python -m hermes_cli.main plugins validate "$GITHUB_WORKSPACE/errno-ref"
           .venv/bin/python -m hermes_cli.main plugins validate "$GITHUB_WORKSPACE/mojibake-ref"
           .venv/bin/python -m hermes_cli.main plugins validate "$GITHUB_WORKSPACE/float-ref"
+          .venv/bin/python -m hermes_cli.main plugins validate "$GITHUB_WORKSPACE/cvss-ref"
       - name: End to end (aux-ledger)
         env:
           PYTHONPATH: ${{ github.workspace }}/hermes
@@ -162,6 +163,10 @@ jobs:
         env:
           PYTHONPATH: ${{ github.workspace }}/hermes
         run: hermes/.venv/bin/python tests/e2e/float_ref_e2e.py
+      - name: End to end (cvss-ref)
+        env:
+          PYTHONPATH: ${{ github.workspace }}/hermes
+        run: hermes/.venv/bin/python tests/e2e/cvss_ref_e2e.py
 
   # wait-ledger needs the human-input hooks, first released in Hermes 0.21.6.
   wait-ledger:

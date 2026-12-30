@@ -28,5 +28,6 @@ plugin with its own README.
 | [errno-ref](errno-ref/README.md) | `@errno:` references that explain a system error for the model: what ECONNREFUSED, [Errno 111] or WinError 32 means and its usual causes, its number on Linux, macOS and Windows, the Python exception it becomes, and Node.js codes like -4058 and ENOTFOUND. |
 | [mojibake-ref](mojibake-ref/README.md) | `@mojibake:` references that repair garbled text for the model: GÃ¼zel becomes Güzel and itâ€™s becomes it’s, with the code page that garbled it (Windows-1252, Windows-1254, a Windows console code page ...), each changed sequence and its bytes, and the usual causes. |
 | [float-ref](float-ref/README.md) | `@float:` references that show the model what a floating-point number really stores: the exact value behind 0.1 and its rounding error, whether a large ID survives as a JavaScript number, what float32, float16 and bfloat16 make of it, and why 0.1 + 0.2 == 0.3 is False. |
+| [cvss-ref](cvss-ref/README.md) | `@cvss:` references that explain a CVSS vector for the model: its score and severity worked out by the formulas of CVSS 2.0, 3.0, 3.1 and 4.0, what each metric means, whether a score written next to it is right, and how the score moves when a metric changes. |
 
 MIT licensed.

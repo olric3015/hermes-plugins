@@ -249,3 +249,13 @@ def float_plugin():
 @pytest.fixture
 def fl(float_plugin):
     return float_plugin.floats
+
+
+@pytest.fixture
+def cvss_plugin():
+    return _load_plugin("cvss-ref")
+
+
+@pytest.fixture
+def cv(cvss_plugin):
+    return cvss_plugin.vectors
